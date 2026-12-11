@@ -1,4 +1,4 @@
-name: CI
+﻿name: CI
 on:
   push:
     branches: [main, master]
@@ -18,12 +18,12 @@ jobs:
         options: >-
           --health-cmd "pg_isready -U ncm" --health-interval 5s --health-timeout 5s --health-retries 10
     env:
-      # Com DATABASE_URL, os testes de integração do pgvector rodam e entram na meta de cobertura.
+      # Com DATABASE_URL, os testes de integraÃ§Ã£o do pgvector rodam e entram na meta de cobertura.
       DATABASE_URL: postgres://ncm:ncm@localhost:5432/ncm
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - uses: pnpm/action-setup@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v5
         with:
           node-version: 20
           cache: pnpm
@@ -33,8 +33,8 @@ jobs:
       - run: pnpm typecheck
       - run: pnpm test
       - run: pnpm --filter @ncm-finder/web build
-      # Regressão de acurácia: 50 produtos, embeddings versionados em data/embeddings (sem baixar modelo, sem API)
-      - name: Regressão de acurácia (top-5)
+      # RegressÃ£o de acurÃ¡cia: 50 produtos, embeddings versionados em data/embeddings (sem baixar modelo, sem API)
+      - name: RegressÃ£o de acurÃ¡cia (top-5)
         run: pnpm eval:regressao
         env:
           EMBEDDING_PROVIDER: local
