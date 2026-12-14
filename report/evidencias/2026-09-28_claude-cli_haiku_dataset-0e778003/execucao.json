@@ -1,0 +1,56 @@
+{
+  "data": "2026-09-28T14:40:20.860Z",
+  "comando": "pnpm eval --hibrido-llm",
+  "modeloEmbedding": "Xenova/bge-m3",
+  "modeloLlm": "claude-cli/haiku",
+  "kExibido": 10,
+  "kLlm": 20,
+  "datasetSha256": "0e77800341f1b3e2997a17b608f4bf7c4d69a53ae1cc8ff706ae7beef27986d9",
+  "tabelaNcm": "Resolução Gecex nº 926/2026 (Vigente em 23/09/2026)",
+  "contagens": {
+    "Vetorial + LLM": {
+      "doCache": 300,
+      "novas": 0,
+      "erros": 0,
+      "semEscolha": 0
+    },
+    "Híbrido + LLM": {
+      "doCache": 299,
+      "novas": 0,
+      "erros": 1,
+      "semEscolha": 2
+    }
+  },
+  "metricas": {
+    "BM25": {
+      "top1": 0.2633333333333333,
+      "top5": 0.49666666666666665,
+      "top10": 0.57,
+      "mrr": 0.3600753968253968
+    },
+    "Vetorial": {
+      "top1": 0.24666666666666667,
+      "top5": 0.5066666666666667,
+      "top10": 0.6033333333333334,
+      "mrr": 0.35667328042328045
+    },
+    "Híbrido (RRF)": {
+      "top1": 0.31333333333333335,
+      "top5": 0.5933333333333334,
+      "top10": 0.6933333333333334,
+      "mrr": 0.4300185185185184
+    },
+    "Vetorial + LLM": {
+      "top1": 0.6233333333333333,
+      "top5": 0.6633333333333333,
+      "top10": 0.6733333333333333,
+      "mrr": 0.6415753968253969
+    },
+    "Híbrido + LLM": {
+      "top1": 0.7,
+      "top5": 0.7366666666666667,
+      "top10": 0.75,
+      "mrr": 0.7203131787802841
+    }
+  }
+}

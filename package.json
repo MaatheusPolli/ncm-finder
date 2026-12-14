@@ -1,5 +1,6 @@
 {
   "name": "ncm-finder",
+  "license": "SEE LICENSE IN LICENSE",
   "private": true,
   "packageManager": "pnpm@9.15.9",
   "engines": {
