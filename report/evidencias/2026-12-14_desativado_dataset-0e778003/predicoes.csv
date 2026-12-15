@@ -1,0 +1,301 @@
+﻿id,descricao,esperado,BM25 | top1,BM25 | acertou,BM25 | posicao_correto,Vetorial | top1,Vetorial | acertou,Vetorial | posicao_correto,Híbrido (RRF) | top1,Híbrido (RRF) | acertou,Híbrido (RRF) | posicao_correto
+1,Filé de peito de frango congelado bandeja 1kg,02071422,02071422,sim,1,03048910,não,,02071422,sim,1
+2,Coxa e sobrecoxa de frango congelada pacote 1kg,02071412,02071423,não,2,02071423,não,3,02071423,não,2
+3,Frango inteiro congelado sem miúdos,02071220,03061710,não,,02091021,não,,02091011,não,
+4,Picanha bovina resfriada embalada a vácuo,02013000,02061000,não,,03038965,não,,02062990,não,
+5,Carne moída bovina congelada 500g,02023000,02062990,não,9,02021000,não,2,02062100,não,2
+6,Costelinha suína congelada temperada,16024900,02064900,não,,02032900,não,4,02032900,não,
+7,Bacon em manta defumado,02101200,63019000,não,,03054300,não,,03054920,não,
+8,Salmão do Atlântico fresco inteiro refrigerado,03021400,03021400,sim,1,03021400,sim,1,03021400,sim,1
+9,Filé de tilápia congelado 800g,03046100,03038952,não,2,03046900,não,2,03038952,não,2
+10,Sardinha em lata com óleo 125g,16041310,16041310,sim,1,15079011,não,6,16041310,sim,1
+11,Atum sólido em óleo lata 170g,16041410,23050000,não,,15121911,não,,15121911,não,
+12,Leite UHT integral caixa 1 litro,04012010,04022910,não,4,04015021,não,4,04011010,não,4
+13,Leite em pó integral lata 400g,04022110,04022910,não,2,04022910,não,2,04022910,não,2
+14,Iogurte natural integral copo 170g,04032000,04032000,sim,1,04032000,sim,1,04032000,sim,1
+15,Manteiga com sal pote 200g,04051000,18040000,não,2,04059010,não,2,04059010,não,2
+16,Queijo muçarela peça 500g,04061010,04064000,não,5,04069020,não,5,04064000,não,3
+17,Queijo parmesão ralado pacote 50g,04062000,04062000,sim,1,04069020,não,4,04062000,sim,1
+18,Ovos brancos de galinha caixa com 12 unidades,04072100,17049010,não,,04071100,não,2,01051500,não,4
+19,Mel de abelha puro silvestre 500g,04090000,01064100,não,8,15219011,não,,15219011,não,5
+20,Batata inglesa fresca kg,07019000,07011000,não,2,07011000,não,4,07011000,não,2
+21,Tomate italiano fresco kg,07020000,21032010,não,,07020000,sim,1,21032010,não,3
+22,Cebola amarela fresca kg,07031019,07031019,sim,1,08103000,não,,07031011,não,3
+23,Alho roxo in natura cabeça,07032090,07032090,sim,1,08011200,não,,43018000,não,4
+24,Alface crespa hidropônica,07051900,07051900,sim,1,29029040,não,,07051100,não,2
+25,Cenoura fresca kg,07061000,07061000,sim,1,08103000,não,,08061000,não,2
+26,Pepino japonês fresco,07070000,07070000,sim,1,07070000,sim,1,07070000,sim,1
+27,Feijão carioca tipo 1 pacote 1kg,07133399,88069300,não,9,18062000,não,10,18062000,não,5
+28,Banana prata kg,08039000,08031000,não,2,01039200,não,,08031000,não,4
+29,Maçã gala nacional kg,08081000,08081000,sim,1,01051500,não,,08081000,sim,1
+30,Uva thompson verde sem semente bandeja 500g,08061000,13021920,não,,10041000,não,,10041000,não,
+31,Laranja pera para suco kg,08051000,20091900,não,5,20091200,não,,20091900,não,9
+32,Limão tahiti kg,08055000,33011300,não,,52085200,não,10,01039200,não,
+33,Castanha de caju torrada e salgada 200g,20081900,08013100,não,,21031010,não,,08013100,não,
+34,Castanha-do-pará sem casca 100g,08012200,08012100,não,2,08012200,sim,1,08012200,sim,1
+35,Uva passa escura 200g,08062000,08062000,sim,1,22041090,não,,22043000,não,3
+36,Abacate manteiga unidade,08044000,18040000,não,,18040000,não,5,18040000,não,9
+37,Mamão papaya unidade,08072000,20079927,não,,20079927,não,2,20079927,não,8
+38,Café torrado em grãos 1kg,09012100,09011110,não,5,09011110,não,3,09011110,não,3
+39,Café torrado e moído tradicional 500g,09012100,11072020,não,7,09012200,não,4,09012200,não,4
+40,Café verde cru em grão arábica saca 60kg,09011110,09021000,não,3,09021000,não,10,09021000,não,3
+41,Pimenta-do-reino preta moída 100g,09041200,32151100,não,5,09041200,sim,1,09041200,sim,1
+42,Canela em pau 30g,09061900,09061100,não,4,09061100,não,7,09061100,não,3
+43,Arroz branco tipo 1 polido pacote 5kg,10063021,10063011,não,2,10063011,não,2,10063011,não,2
+44,Arroz integral pacote 1kg,10062020,04022910,não,8,18062000,não,,18062000,não,2
+45,Milho de pipoca pacote 500g,10059010,11031300,não,,10084090,não,,11031300,não,
+46,Farinha de trigo tipo 1 pacote 1kg,11010010,11022000,não,2,11010010,sim,1,11010010,sim,1
+47,Farinha de mandioca torrada 500g,11062000,19054000,não,,12081000,não,,11081400,não,
+48,Aveia em flocos finos 250g,11041200,11041200,sim,1,11041200,sim,1,11041200,sim,1
+49,Amido de milho caixa 500g,11081200,11081200,sim,1,11081200,sim,1,11081200,sim,1
+50,Soja em grão a granel para indústria,12019000,12081000,não,2,12011000,não,2,12011000,não,2
+51,Amendoim cru sem casca 500g,12024200,44079960,não,,08021200,não,6,08021200,não,
+52,Óleo de soja refinado garrafa 900ml,15079011,15079019,não,4,15079011,sim,1,15079019,não,2
+53,Azeite de oliva extra virgem garrafa 500ml,15092000,15092000,sim,1,15092000,sim,1,15092000,sim,1
+54,Margarina cremosa com sal pote 500g,15171000,15171000,sim,1,19012010,não,,15171000,sim,1
+55,Salsicha tipo hot dog pacote 500g,16010000,84082020,não,,01039200,não,,01039200,não,
+56,Linguiça calabresa defumada 400g,16010000,39072931,não,,03054200,não,,03054200,não,
+57,Presunto cozido fatiado 200g,16024100,51121100,não,,72052910,não,,51121100,não,
+58,Açúcar refinado pacote 1kg,17019900,21069021,não,,17011400,não,6,17011400,não,
+59,Bala de goma sabor frutas 100g,17049020,13012000,não,,08045030,não,,13012000,não,
+60,Chiclete goma de mascar sem açúcar,17041000,21069050,não,2,17041000,sim,1,17041000,sim,1
+61,Chocolate ao leite barra 100g,18063210,18063110,não,2,17049010,não,,17049010,não,4
+62,Cacau em pó 100% sem açúcar 200g,18050000,18050000,sim,1,18050000,sim,1,18050000,sim,1
+63,Achocolatado em pó 400g,18061000,39072931,não,,18050000,não,,18050000,não,
+64,Macarrão espaguete sem ovos 500g,19021900,19021100,não,4,19021100,não,3,19021100,não,2
+65,Macarrão instantâneo sabor galinha 85g,19023000,01051500,não,,01051400,não,,01051500,não,7
+66,Biscoito cream cracker 400g,19059020,39072931,não,4,19012020,não,,19012020,não,10
+67,Biscoito recheado sabor chocolate 130g,19053100,18063110,não,7,18063110,não,8,18063110,não,6
+68,Pão de forma tradicional 500g,19059010,19059010,sim,1,44119490,não,6,19059010,sim,1
+69,Cereal matinal flocos de milho 300g,19041000,11042300,não,5,10084090,não,,19042000,não,5
+70,Extrato de tomate lata 340g,20029000,20095000,não,,32012000,não,,32012000,não,
+71,Milho verde em conserva lata 200g,20058000,09022000,não,10,20058000,sim,1,09021000,não,2
+72,Ervilha em conserva lata 200g,20054000,07081000,não,3,20054000,sim,1,07081000,não,2
+73,Azeitona verde em conserva vidro 200g,20057000,70109012,não,9,07099200,não,2,70109022,não,4
+74,Geleia de morango vidro 320g,20079910,08101000,não,4,70172000,não,,70172000,não,8
+75,Suco de laranja integral garrafa 1 litro,20091200,20091900,não,3,70109011,não,3,20091900,não,2
+76,Ketchup tradicional 400g,21032010,39072931,não,6,21032010,sim,1,21032010,sim,1
+77,Maionese pote 500g,21039011,21039019,não,6,21039011,sim,1,21039011,sim,1
+78,Molho de soja shoyu 150ml,21031010,21031090,não,2,21031010,sim,1,21031010,sim,1
+79,Mostarda amarela 200g,21033021,21033010,não,3,21039011,não,2,21033021,sim,1
+80,Sorvete sabor chocolate pote 2 litros,21050010,18063110,não,,21050010,sim,1,18062000,não,3
+81,Caldo de galinha em tablete caixa 57g,21041011,21041019,não,3,21041011,sim,1,21041011,sim,1
+82,Fermento biológico seco instantâneo 10g,21021090,73090020,não,,55144100,não,,55144100,não,
+83,Água mineral sem gás garrafa 500ml,22011000,39076100,não,,22029100,não,3,27050000,não,7
+84,Refrigerante de cola lata 350ml,22021000,39076100,não,,76129020,não,,73102110,não,
+85,Cerveja pilsen lata 350ml,22030000,39076100,não,2,22030000,sim,1,22030000,sim,1
+86,Vinho tinto seco cabernet garrafa 750ml,22042100,39076100,não,,22051000,não,3,22042211,não,4
+87,Cachaça artesanal garrafa 1 litro,22084000,96170010,não,,70109011,não,,70109011,não,
+88,Vodka garrafa 1 litro,22086000,96170010,não,,70109011,não,5,70109011,não,
+89,Vinagre de álcool 750ml,22090000,39076100,não,,22071010,não,,22072011,não,
+90,Ração seca para cães adultos saco 15kg,23091000,23091000,sim,1,01039200,não,5,23091000,sim,1
+91,Ração úmida para gatos sachê 85g,23091000,23091000,sim,1,01051300,não,7,23091000,sim,1
+92,Cigarro com filtro maço com 20 unidades,24022000,56012291,não,3,09082200,não,,48232010,não,6
+93,Sal refinado iodado pacote 1kg,25010020,23099020,não,9,21031010,não,,23099020,não,8
+94,Cimento portland CP II saco 50kg,25232910,25232990,não,2,25232990,não,3,25232990,não,3
+95,Cal hidratada para construção saco 20kg,25222000,25169000,não,,25223000,não,3,25223000,não,3
+96,Óleo diesel S10,27101921,27101921,sim,1,15121911,não,3,27101921,sim,1
+97,Gás liquefeito de petróleo botijão 13kg,27111910,27111910,sim,1,27111910,sim,1,27111910,sim,1
+98,Óleo lubrificante para motor de carro 1 litro,27101932,84133030,não,,34031110,não,,34031110,não,
+99,Carvão vegetal saco 3kg,44029000,44029000,sim,1,44022000,não,3,44022000,não,2
+100,Água sanitária hipoclorito de sódio 2 litros,28289011,28289011,sim,1,28289020,não,2,28289011,sim,1
+101,Bicarbonato de sódio 80g,28363000,28363000,sim,1,28151200,não,,29302024,não,6
+102,Curativo adesivo caixa com 40 unidades,30051090,30051030,não,5,30051050,não,3,30051020,não,5
+103,Tinta acrílica fosca para parede lata 18 litros,32091010,55063000,não,,39069054,não,,39069054,não,
+104,Esmalte para unhas vermelho 8ml,33043000,39076100,não,,32073000,não,,32072099,não,
+105,Batom matte vermelho,33041000,28047020,não,,09030010,não,,09030010,não,
+106,Perfume feminino eau de parfum 100ml,33030010,39076100,não,,62063000,não,4,62063000,não,
+107,Protetor solar FPS 50 loção 200ml,33049990,39076100,não,,39211310,não,,39076100,não,
+108,Hidratante corporal loção 400ml,33049910,39076100,não,,33049910,sim,1,33049910,sim,1
+109,Shampoo para cabelos cacheados 400ml,33051000,39076100,não,,51081000,não,,33053000,não,
+110,Condicionador hidratante 400ml,33059000,39076100,não,,33072090,não,,33072090,não,
+111,Creme dental com flúor 90g,33061000,28013000,não,,33069000,não,3,28013000,não,9
+112,Fio dental 50m,33062000,70191100,não,,73071910,não,10,73071910,não,
+113,Desodorante antitranspirante aerossol 150ml,33072010,39076100,não,,33072010,sim,1,33072010,sim,1
+114,Sabonete em barra 90g,34011190,84485940,não,,34011190,sim,1,34011190,sim,1
+115,Vela decorativa aromática de parafina,34060000,27122000,não,,27129000,não,3,27122000,não,4
+116,Cola branca escolar 90g,35061090,39261000,não,10,35069190,não,5,35069190,não,4
+117,Fósforos caixa com 40 palitos,36050000,48193000,não,2,36050000,sim,1,36050000,sim,1
+118,Sacola plástica de supermercado pacote com 100,39232190,25084010,não,,48193000,não,,25084010,não,
+119,Pote plástico com tampa para alimentos 1 litro,39241000,39235000,não,,39232110,não,,39235000,não,
+120,Balde plástico 10 litros,39249000,84283200,não,,39232910,não,,39202011,não,
+121,Tubo de PVC para esgoto 100mm barra 6m,39172300,70022000,não,,39172210,não,,39172210,não,
+122,Caixa d'água de polietileno 1000 litros,39251000,39019030,não,,39221000,não,7,39019030,não,
+123,Saco de lixo 100 litros rolo com 15,39232190,74091100,não,,39232110,não,6,39232110,não,
+124,Copo descartável plástico 200ml pacote com 100,39241000,39076100,não,,39251000,não,10,39076100,não,
+125,Pneu para automóvel aro 15 185/65R15,40111000,87149200,não,,40119010,não,,40119010,não,
+126,Pneu para bicicleta aro 29,40115000,87120010,não,2,73151110,não,2,40115000,sim,1
+127,Borracha escolar branca para apagar,40169200,40169200,sim,1,40169200,sim,1,40169200,sim,1
+128,Preservativo masculino lubrificado caixa com 3,40141000,40141000,sim,1,40141000,sim,1,40141000,sim,1
+129,Bolsa feminina de couro legítimo,42022100,42050000,não,5,42022100,sim,1,42022100,sim,1
+130,Mochila escolar de poliéster com zíper,42029200,39261000,não,,39211310,não,,60063420,não,
+131,Carteira masculina de couro,42023100,42029100,não,4,42029100,não,6,42029100,não,4
+132,Cinto de couro masculino,42033000,42033000,sim,1,42033000,sim,1,42033000,sim,1
+133,Jaqueta de couro legítimo masculina,42031000,03039190,não,,42032100,não,5,03039190,não,10
+134,Porta de madeira maciça para interior,44182900,71101910,não,5,44182100,não,2,44182100,não,2
+135,Palete de madeira PBR,44152000,44050000,não,,44152000,sim,1,44192000,não,3
+136,Papel higiênico folha dupla pacote com 12 rolos,48181000,48030090,não,2,48181000,sim,1,48181000,sim,1
+137,Papel toalha de cozinha 2 rolos,48182000,48183000,não,2,48182000,sim,1,48182000,sim,1
+138,Guardanapo de papel 50 unidades,48183000,48183000,sim,1,48183000,sim,1,48183000,sim,1
+139,Fralda descartável infantil tamanho G pacote com 30,96190000,96190000,sim,1,96190000,sim,1,96190000,sim,1
+140,Absorvente higiênico com abas pacote com 8,96190000,96190000,sim,1,96190000,sim,1,96190000,sim,1
+141,Papel sulfite A4 75g resma com 500 folhas,48025610,48053000,não,,48053000,não,,48053000,não,
+142,Caderno espiral universitário 10 matérias,48202000,48131000,não,3,96085000,não,,48131000,não,5
+143,Envelope de papel ofício branco pacote com 100,48171000,48045910,não,,48171000,sim,1,48045910,não,2
+144,Caixa de papelão ondulado para mudança,48191000,48191000,sim,1,48081000,não,3,48191000,sim,1
+145,Livro de romance impresso capa brochura,49019900,49019900,sim,1,49011000,não,2,49011000,não,2
+146,Jornal diário impresso,49021000,48010090,não,,49021000,sim,1,48010020,não,6
+147,Etiqueta adesiva de papel impressa com código de barras,48211000,48211000,sim,1,48114110,não,,84433291,não,2
+148,Camiseta masculina de algodão malha gola redonda,61091000,61091000,sim,1,61051000,não,2,61091000,sim,1
+149,Camiseta esportiva dry fit de poliéster,61099000,61091000,não,2,64021900,não,,61091000,não,6
+150,Calça jeans masculina slim de algodão,62034200,61045200,não,7,62052000,não,,61045200,não,
+151,Calça jeans feminina skinny de algodão,62046200,61045200,não,4,62132000,não,,61045200,não,10
+152,Bermuda jeans masculina de algodão,62034200,61034200,não,2,62052000,não,4,61034200,não,2
+153,Vestido de malha de algodão feminino,61044200,61044200,sim,1,61044200,sim,1,61044200,sim,1
+154,Camisa social masculina de tecido de algodão,62052000,61072100,não,3,62052000,sim,1,62052000,sim,1
+155,Blusa de moletom de algodão com capuz,61102000,61061000,não,,62063000,não,,62063000,não,
+156,Meia de algodão cano curto pacote com 3 pares,61159500,61159500,sim,1,61159500,sim,1,61159500,sim,1
+157,Cueca boxer de malha de algodão,61071100,61071100,sim,1,61071100,sim,1,61071100,sim,1
+158,Sutiã de renda com bojo,62121000,62121000,sim,1,58043010,não,3,62121000,sim,1
+159,Pijama feminino de malha de algodão,61083100,61083100,sim,1,61083100,sim,1,61083100,sim,1
+160,Boné de algodão com aba curva,65050011,73079200,não,,52030000,não,,52030000,não,
+161,Toalha de banho felpuda de algodão,63026000,61121100,não,,60019100,não,,61079100,não,
+162,Lençol de casal de algodão 200 fios,63023100,52122400,não,,52122400,não,,52122400,não,
+163,Cobertor de microfibra de poliéster casal,63014000,63019000,não,5,39211310,não,,39211310,não,
+164,Cortina de poliéster para sala,63039200,63031990,não,4,39219020,não,,59022000,não,
+165,Pano de chão de algodão,63071000,63071000,sim,1,52122400,não,,52030000,não,5
+166,Linha de algodão para crochê novelo,52071000,52079000,não,2,52041932,não,,52041911,não,9
+167,Tênis de corrida masculino com amortecimento,64041100,95066100,não,5,64041100,sim,1,95065100,não,2
+168,Tênis casual de lona com sola de borracha,64041900,64041100,não,4,64041100,não,2,64041100,não,2
+169,Chinelo de dedo de borracha,64022000,64032000,não,,40081900,não,,40081900,não,
+170,Sandália feminina de couro com sola de couro,64035990,64051020,não,6,64035190,não,5,64035910,não,6
+171,Chuteira de futebol de campo sintética,64021900,30059020,não,,51113010,não,,30059020,não,
+172,Sapato feminino de salto com cabedal sintético,64029990,64062000,não,,64032000,não,,64069010,não,
+173,Capacete para motociclista fechado,65061090,86069100,não,,39235000,não,,16052100,não,
+174,Guarda-chuva automático dobrável,66019110,66019900,não,5,66032000,não,8,66032000,não,6
+175,Chapéu de palha,65040090,65040010,não,7,65020010,não,,65020010,não,
+176,Porcelanato polido 60x60 caixa,69072100,10063011,não,,39081013,não,,10063011,não,
+177,Vaso sanitário de louça com caixa acoplada,69101000,84229010,não,9,39222000,não,,39222000,não,
+178,Telha cerâmica colonial,69051000,69051000,sim,1,69051000,sim,1,69051000,sim,1
+179,Tijolo cerâmico 8 furos,69041000,69041000,sim,1,69049000,não,2,69041000,sim,1
+180,Caneca de cerâmica 300ml,69120000,39076100,não,,69111010,não,2,69120000,sim,1
+181,Espelho de parede com moldura de madeira,70099200,44149000,não,10,44141000,não,2,44141000,não,4
+182,Anel de ouro 18k,71131900,28433010,não,,71081310,não,,71082000,não,
+183,Brinco de prata 925,71131100,26161000,não,,71081310,não,,71110000,não,10
+184,Colar de bijuteria folheado,71171900,71179000,não,2,91131000,não,,71132000,não,7
+185,Vergalhão de aço CA-50 10mm barra 12m,72142000,69031011,não,,72259990,não,,72191100,não,
+186,Arame farpado rolo 500m,73130000,73130000,sim,1,73130000,sim,1,73130000,sim,1
+187,Parafuso de aço sextavado,73181500,73181200,não,3,73181400,não,9,73181400,não,3
+188,Pia de cozinha de aço inox,73241000,73241000,sim,1,73241000,sim,1,73241000,sim,1
+189,Fogão a gás 4 bocas,73211100,93031000,não,,73218100,não,2,93031000,não,3
+190,Faca de cozinha de aço inox,82119210,82119210,sim,1,82159910,não,2,82119210,sim,1
+191,Tesoura de uso geral,82130000,84672910,não,2,82130000,sim,1,82130000,sim,1
+192,Martelo de unha,82052000,82142000,não,4,82052000,sim,1,82052000,sim,1
+193,Chave de fenda,82054000,82054000,sim,1,82041200,não,4,82054000,sim,1
+194,Cadeado de latão 40mm,83011000,74092900,não,3,72269100,não,,72269100,não,7
+195,Fechadura para porta de madeira,83014000,83014000,sim,1,83013000,não,4,83013000,não,2
+196,Dobradiça de aço para porta,83021000,83021000,sim,1,83021000,sim,1,83021000,sim,1
+197,Mouse óptico USB com fio,84716053,84716053,sim,1,90011011,não,,84716053,sim,1
+198,Geladeira frost free duplex 400 litros,84181000,39072931,não,,73102920,não,,39072931,não,
+199,Freezer horizontal 1 porta 300 litros,84183000,84181000,não,8,73102920,não,6,84181000,não,2
+200,Ar condicionado split 12000 BTU,84151011,84159010,não,3,84159020,não,3,84159010,não,3
+201,Máquina de lavar roupa 12kg,84502020,84502090,não,2,84502020,sim,1,84502020,sim,1
+202,Lava-louças 8 serviços,84221100,39241000,não,,69120000,não,,39241000,não,
+203,Aspirador de pó 1200W,85081100,85086000,não,,85081100,sim,1,85086000,não,4
+204,Ferro de passar roupa a vapor,85164000,85164000,sim,1,73241000,não,,85164000,sim,1
+205,Secador de cabelo 2000W,85163100,85163100,sim,1,85081100,não,2,85163100,sim,1
+206,Forno micro-ondas 30 litros,85165000,85165000,sim,1,85165000,sim,1,85165000,sim,1
+207,Cafeteira elétrica de filtro,85167100,70134210,não,,85167920,não,3,84213910,não,7
+208,Chuveiro elétrico 220V,85161000,39221000,não,,85071010,não,,39221000,não,4
+209,Torradeira elétrica 2 fatias,85167200,85167200,sim,1,85167200,sim,1,85167200,sim,1
+210,Smartphone 128GB tela 6.5 polegadas,85171300,39211310,não,,37031010,não,,39211310,não,
+211,Fone de ouvido bluetooth sem fio,85183000,85183000,sim,1,85171100,não,6,85183000,sim,1
+212,Carregador portátil power bank 10000mAh,85076000,84295119,não,,85073011,não,,84295119,não,
+213,Smart TV LED 50 polegadas 4K,85287200,39211310,não,,85414121,não,,85414121,não,
+214,Cabo HDMI 2 metros,85444200,76149010,não,,55029010,não,,85447020,não,
+215,Disjuntor monopolar 20A,85362000,85118020,não,3,85389020,não,,85389020,não,4
+216,Fio elétrico de cobre flexível 2.5mm rolo 100m,85444900,74091100,não,,72083910,não,,74091100,não,
+217,Barbeador elétrico recarregável,85101000,86012000,não,,85109011,não,2,85164000,não,6
+218,Console de videogame,95045000,84595900,não,,95045000,sim,1,84595900,não,2
+219,Bicicleta aro 29 mountain bike,87120010,87120010,sim,1,73151110,não,4,87120010,sim,1
+220,Pastilha de freio dianteira para carro,87083019,68138110,não,,68138110,não,3,68138110,não,3
+221,Carrinho de bebê,87150000,87150000,sim,1,87150000,sim,1,87150000,sim,1
+222,Óculos de sol com proteção UV,90041000,90041000,sim,1,70159020,não,2,90041000,sim,1
+223,Armação de óculos de grau de acetato,90031100,90041000,não,,90031100,sim,1,90041000,não,5
+224,Lente de contato gelatinosa,90013000,81019910,não,2,90013000,sim,1,90013000,sim,1
+225,Termômetro clínico digital,90251990,90251119,não,,90251111,não,9,90251111,não,4
+226,Violão acústico de nylon,92029000,85437091,não,,92011000,não,8,85437091,não,9
+227,Teclado musical eletrônico 61 teclas,92071090,84716052,não,9,92019000,não,7,92019000,não,5
+228,Sofá 3 lugares estofado,94016100,94016100,sim,1,94016100,sim,1,94016100,sim,1
+229,Colchão de espuma casal,94042100,68062000,não,,94042100,sim,1,68062000,não,2
+230,Travesseiro de fibra siliconada,94049000,94049000,sim,1,61113000,não,,61113000,não,3
+231,Mesa de jantar de madeira 6 lugares,94036000,69111010,não,,44192000,não,,44199000,não,
+232,Guarda-roupa de MDF 6 portas,94035000,66011000,não,,83030000,não,,66032000,não,
+233,Bola de futebol de campo,95066200,95066100,não,,61151011,não,5,51113010,não,4
+234,Bicicleta ergométrica,95069100,87120010,não,,73151110,não,,87120010,não,
+235,Vara de pesca de fibra de carbono,95071000,95071000,sim,1,95071000,sim,1,95071000,sim,1
+236,Baralho de cartas,95044000,95044000,sim,1,48236100,não,2,95044000,sim,1
+237,Caneta esferográfica azul,96081000,96081000,sim,1,96081000,sim,1,96081000,sim,1
+238,Lápis grafite HB,96091000,85451920,não,2,96091000,sim,1,96091000,sim,1
+239,Escova de dentes macia,96032100,96032100,sim,1,09082100,não,5,96032100,sim,1
+240,Pente de cabelo de plástico,96151100,96151100,sim,1,96151100,sim,1,96151100,sim,1
+241,Isqueiro descartável,96131000,96138000,não,3,96131000,sim,1,96131000,sim,1
+242,Garrafa térmica 1 litro,96170010,96170010,sim,1,96170010,sim,1,96170010,sim,1
+243,Vassoura de piaçava,96031000,96031000,sim,1,14049010,não,3,96031000,sim,1
+244,Botão de plástico para roupa,96062100,63021000,não,,96062100,sim,1,63021000,não,2
+245,Cebola roxa kg,07031019,07031019,sim,1,51071011,não,,07031011,não,2
+246,Salmão congelado em postas,03031300,03031100,não,2,03031100,não,3,03031100,não,2
+247,Leite condensado lata 395g,04029900,04015010,não,,04022930,não,,04022910,não,
+248,Requeijão cremoso copo 200g,04061090,04061090,sim,1,04069030,não,4,04061090,sim,1
+249,Farinha de milho flocada 500g,11041900,11022000,não,,11022000,não,10,11022000,não,
+250,Tapioca goma de mandioca hidratada 500g,11081400,19030000,não,2,13012000,não,3,19030000,não,3
+251,Alho descascado congelado,07108000,07032090,não,,03049400,não,,07032090,não,
+252,Batata frita pré-frita congelada 2kg,20041000,32074010,não,,07011000,não,3,07011000,não,2
+253,Pipoca de micro-ondas 100g,20089900,85437014,não,,02076000,não,,02076000,não,
+254,Refrigerante guaraná garrafa 2 litros,22021000,84198991,não,,70109022,não,,70109021,não,
+255,Água de coco integral 1 litro,20098921,20098922,não,2,20098921,sim,1,20098921,sim,1
+256,Espumante brut 750ml,22041010,39076100,não,,22041010,sim,1,22041010,sim,1
+257,Queijo prato fatiado 150g,04069020,04064000,não,,04069020,sim,1,04069020,sim,1
+258,Amaciante de roupas 2 litros,38099190,63021000,não,,52121200,não,,84501900,não,
+259,Pasta de amendoim integral 500g,20081100,04022910,não,,19012010,não,10,23050000,não,
+260,Palmito pupunha em conserva vidro 300g,20089100,70172000,não,3,39251000,não,,39251000,não,10
+261,Filé mignon bovino congelado,02023000,05040011,não,,02075300,não,,02075300,não,
+262,Cacau em amêndoas cru,18010000,18020000,não,4,18050000,não,,18050000,não,3
+263,Camarão descascado congelado 400g,03061790,39072931,não,,03063500,não,8,10062020,não,7
+264,Picolé de frutas,21050010,08135000,não,,08103000,não,,08135000,não,
+265,Leite fermentado 80g,04039000,04039000,sim,1,04021010,não,,04039000,sim,1
+266,Cerveja sem álcool lata 350ml,22029100,22029100,sim,1,76129020,não,6,22029100,sim,1
+267,Ração para peixes ornamentais 50g,23099090,03011900,não,,03011110,não,,03011110,não,
+268,Pneu para motocicleta aro 17,40114000,87149200,não,2,40117010,não,2,40114000,sim,1
+269,Bolsa térmica de nylon para marmita,42029200,96170010,não,,40149010,não,,70200010,não,
+270,Tapete de algodão para sala,57050000,73219000,não,,52082300,não,,52082300,não,
+271,Carpete de nylon rolo,57032900,74091100,não,,48119019,não,,48132000,não,
+272,Luva de algodão para jardinagem,61169200,61169200,sim,1,52030000,não,8,61169200,sim,1
+273,Gravata de seda,62151000,62151000,sim,1,50020000,não,2,62151000,sim,1
+274,Lenço de pescoço de viscose,62144000,61171000,não,6,62132000,não,5,62149010,não,5
+275,Blazer feminino de poliéster,62043300,61043200,não,7,61043300,não,2,61043200,não,5
+276,Maiô de natação de poliamida,61124100,39081013,não,,61124900,não,2,39081013,não,4
+277,Sunga masculina de poliamida,61123100,39081013,não,,61052000,não,5,39081013,não,2
+278,Meia-calça feminina de poliamida,61152100,61151014,não,,61151093,não,10,61151093,não,
+279,Parafusadeira a bateria,84672992,84672992,sim,1,84672992,sim,1,84672992,sim,1
+280,Balança digital de cozinha,84238190,85286910,não,,84231000,não,6,84231000,não,8
+281,Calculadora de bolso,84701000,84701000,sim,1,84701000,sim,1,84701000,sim,1
+282,Relógio de parede,91052100,91052900,não,2,91052900,não,2,91052900,não,2
+283,Cadeira de madeira para cozinha,94016900,44199000,não,,44192000,não,,44199000,não,
+284,Luminária pendente de metal para teto,94051190,94031000,não,3,94051990,não,2,94051990,não,2
+285,Tábua de passar roupa de aço,73239900,44191100,não,,73239900,sim,1,44191100,não,6
+286,Grelha de churrasco de aço inox,73239300,84163000,não,,82159910,não,,82159910,não,
+287,Panela de pressão de alumínio 4.5 litros,76151000,85167910,não,,76129020,não,,76129020,não,
+288,Papel alumínio rolo 30cm x 7.5m,76071190,48132000,não,,76071990,não,,48232091,não,
+289,Escada de alumínio 5 degraus,76169900,84284000,não,,76032000,não,,76069100,não,
+290,Lixa d'água para madeira,68052000,59039010,não,,44083991,não,,44013200,não,
+291,Disco de corte para esmerilhadeira,68042211,85193000,não,,84609012,não,,84623200,não,
+292,Esponja de aço para limpeza,73231000,73231000,sim,1,76151000,não,2,73231000,sim,1
+293,Pregos de aço 17x21 kg,73170090,73170090,sim,1,73021010,não,,73021010,não,7
+294,Corrente de aço para cachorro,73158900,16041430,não,,73158100,não,3,16041430,não,5
+295,Cabide de plástico,39269090,39159000,não,,39172210,não,,39172900,não,
+296,Cadeira de plástico monobloco empilhável,94018000,87149612,não,,87149612,não,,87149612,não,
+297,Brinquedo quebra-cabeça 500 peças,95030070,95030070,sim,1,95030070,sim,1,95030070,sim,1
+298,Boneca de vinil,95030022,,não,,40081900,não,2,40081900,não,2
+299,Árvore de natal artificial 1.80m,95051000,95051000,sim,1,54050000,não,,72224010,não,4
+300,Carrinho de controle remoto,95030097,87150000,não,10,87150000,não,,87150000,não,

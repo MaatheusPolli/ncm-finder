@@ -138,7 +138,8 @@ resultados.push(await avaliar("Híbrido (RRF)", async (d) => (await buscarHibrid
 // Candidatos enviados ao LLM: mais que o k exibido sobe o teto do rerank (o LLM só escolhe entre o que recebe).
 const K_LLM = Number(process.env.K_LLM ?? K);
 
-const reranker = criarReranker();
+// Avaliações sem LLM devem funcionar mesmo se o .env apontar a um provedor sem credencial.
+const reranker = flags.regressao || flags["sem-llm"] ? new NoopReranker() : criarReranker();
 const modeloLlm = descreverReranker(reranker);
 const notasLlm: string[] = [];
 const respostasLlm: Record<string, RespostaLlm[]> = {};

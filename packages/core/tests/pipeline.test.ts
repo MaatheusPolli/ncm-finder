@@ -128,6 +128,15 @@ describe("classificar", () => {
     expect(buscar.mock.calls.map((c) => c[2])).toEqual([50, 1]);
   });
 
+  it("rejeita k não finito antes de consultar o índice", async () => {
+    const vetores = await montarStore();
+    const buscar = vi.spyOn(vetores, "buscar");
+    const classificar = criarClassificador({ embeddings: fakeEmbeddings, vetores, reranker: new NoopReranker() });
+    await expect(classificar({ descricao: "mel" }, { k: Number.NaN })).rejects.toThrow(/k/);
+    await expect(classificar({ descricao: "mel" }, { k: Infinity })).rejects.toThrow(/k/);
+    expect(buscar).not.toHaveBeenCalled();
+  });
+
   it("sem candidatos não chama o reranker", async () => {
     const reranker = { escolher: vi.fn() };
     const classificar = criarClassificador({ embeddings: fakeEmbeddings, vetores: new MemoryVectorStore(), reranker });

@@ -63,6 +63,7 @@ export function criarClassificador(deps: DependenciasClassificador) {
     { modo = "vetorial+llm", k = K_PADRAO }: OpcoesClassificacao = {},
   ): Promise<ResultadoClassificacao & { cache: boolean }> {
     const entrada = EntradaClassificacaoSchema.parse(entradaBruta);
+    if (!Number.isFinite(k)) throw new RangeError("k deve ser um número finito entre 1 e 50.");
     const kEfetivo = Math.min(Math.max(1, Math.trunc(k)), K_MAXIMO);
     const hash = hashEntrada(entrada, modo, assinaturaBusca, kEfetivo);
 
